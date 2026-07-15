@@ -1,17 +1,16 @@
-# Real-Time User Search
+# Real-Time User Search Filter using JavaScript
 
 ## Features
-- Real-time search
+- Search users instantly
+- Dynamic user cards
 - Responsive design
-- Clean UI
-- Fast filtering
 
 ## Technologies Used
 - HTML
 - CSS
 - JavaScript
 
-## Live Demo
+## Live Demo Link
 https://munna1911.github.io/real-time-user-search-project-1/
 
 ## GitHub Repository
