@@ -87,10 +87,6 @@ input{
     margin-left: 10px;
 }
 
-input:hover{
-    cursor: pointer;
-}
-
 .mainContainer{
     display: flex;
     flex-wrap: wrap;
